@@ -1,0 +1,22 @@
+{
+  "hudcolor.title": "HUD Color",
+  "hudcolor.category.general": "General",
+  "hudcolor.category.elements": "Elements",
+  "hudcolor.global.enabled": "Global color (everything)",
+  "hudcolor.global.enabled.tooltip": "Applies to every element that has no custom color enabled.",
+  "hudcolor.global.color": "Global color",
+  "hudcolor.element.enabled": "Enable",
+  "hudcolor.element.color": "Color",
+  "hudcolor.element.hotbar": "Hotbar",
+  "hudcolor.element.hearts": "Hearts",
+  "hudcolor.element.hunger": "Hunger",
+  "hudcolor.element.armor": "Armor",
+  "hudcolor.element.air": "Air bubbles",
+  "hudcolor.element.xp": "XP bar",
+  "hudcolor.element.crosshair": "Crosshair",
+  "hudcolor.element.inventory": "Inventory and containers",
+  "hudcolor.element.menus": "Menus and buttons",
+  "hudcolor.element.text": "Text (white)",
+  "hudcolor.element.shield_wood": "Shield: wood (press F3+T to apply)",
+  "hudcolor.element.shield_iron": "Shield: iron (press F3+T to apply)"
+}

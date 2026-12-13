@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "com.hudcolor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "SpriteContentsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

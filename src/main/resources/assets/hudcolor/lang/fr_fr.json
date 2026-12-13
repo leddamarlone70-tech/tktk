@@ -1,0 +1,22 @@
+{
+  "hudcolor.title": "HUD Color",
+  "hudcolor.category.general": "Général",
+  "hudcolor.category.elements": "Éléments",
+  "hudcolor.global.enabled": "Couleur globale (tout)",
+  "hudcolor.global.enabled.tooltip": "S'applique à tous les éléments dont la couleur personnalisée n'est pas activée.",
+  "hudcolor.global.color": "Couleur globale",
+  "hudcolor.element.enabled": "Activer",
+  "hudcolor.element.color": "Couleur",
+  "hudcolor.element.hotbar": "Barre d'objets (hotbar)",
+  "hudcolor.element.hearts": "Cœurs",
+  "hudcolor.element.hunger": "Faim",
+  "hudcolor.element.armor": "Armure",
+  "hudcolor.element.air": "Bulles d'air",
+  "hudcolor.element.xp": "Barre d'XP",
+  "hudcolor.element.crosshair": "Viseur",
+  "hudcolor.element.inventory": "Inventaire et conteneurs",
+  "hudcolor.element.menus": "Menus et boutons",
+  "hudcolor.element.text": "Texte (blanc)",
+  "hudcolor.element.shield_wood": "Bouclier : bois (F3+T pour appliquer)",
+  "hudcolor.element.shield_iron": "Bouclier : fer (F3+T pour appliquer)"
+}

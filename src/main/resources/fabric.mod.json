@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "hudcolor",
+  "version": "${version}",
+  "name": "HUD Color",
+  "description": "Change la couleur du HUD (hotbar, cœurs, faim, armure, XP, texte, inventaire, menus...) avec un panneau de réglages.",
+  "authors": ["Toi"],
+  "license": "MIT",
+  "icon": "assets/hudcolor/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.hudcolor.HudColorMod"],
+    "modmenu": ["com.hudcolor.ModMenuIntegration"]
+  },
+  "mixins": [
+    { "config": "hudcolor.mixins.json", "environment": "client" },
+    { "config": "hudcolor.shield.mixins.json", "environment": "client" },
+    { "config": "hudcolor.text.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "cloth-config": "*"
+  },
+  "recommends": {
+    "modmenu": "*"
+  }
+}

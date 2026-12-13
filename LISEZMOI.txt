@@ -1,0 +1,27 @@
+HUD Color 1.3.1 - projet complet (chat + bouclier corriges)
+===========================================================
+
+FICHIERS CHANGES PAR RAPPORT A TA VERSION 1.3.0 :
+  gradle.properties                                   -> mod_version=1.3.1
+  src/main/resources/fabric.mod.json                  -> ajoute hudcolor.text.mixins.json
+  src/main/resources/hudcolor.text.mixins.json        -> NOUVEAU
+  src/main/java/com/hudcolor/TextHook.java            -> NOUVEAU
+  src/main/java/com/hudcolor/mixin/FontMixin.java     -> NOUVEAU  (couleur du chat et de tous les textes)
+  src/main/java/com/hudcolor/ShieldRecolor.java       -> bouclier renforce + messages dans le log
+  src/main/java/com/hudcolor/mixin/SpriteContentsMixin.java -> 2 points d'accroche
+Tout le reste est identique a ce que tu m'as envoye.
+
+POUR COMPILER (GitHub) :
+  Remplace les fichiers de ton depot par ceux du zip (garde les memes dossiers), puis
+  l'onglet Actions -> artefact "hudcolor-jar". Prends le jar SANS "-sources" dans le nom.
+
+POUR VERIFIER (.minecraft/logs/latest.log, cherche "[HudColor]") :
+  Chat :     "[HudColor] texte : le hook Font.prepare est actif"
+  Bouclier : "bouclier : le hook SpriteContents est actif"
+             "bouclier : texture trouvee ... (bois #..., fer #...)"
+             "bouclier ... : N pixels recolores"
+  Pour le bouclier : coche "Activer" dans son entree, choisis une couleur, puis F3+T.
+  Si ca ne marche pas, envoie-moi toutes les lignes "[HudColor]".
+
+NOTE : FontMixin utilise les noms du jeu "en production", donc il ne marche que dans le jar final
+(pas avec runClient). C'est voulu.
